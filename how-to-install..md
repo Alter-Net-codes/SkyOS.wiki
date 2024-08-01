@@ -1,4 +1,4 @@
-Boot up a computer capable of running Python and then go to 
+Boot up a computer (or VM virtual machine) capable of running Python and then go to 
 
 https://github.com/Alter-Net-codes/SkyOS/releases
 
