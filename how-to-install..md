@@ -6,7 +6,7 @@ and choose the latest release.
 
 Download the zip.
 
-Extract said zip.
+Extract the zip.
 
 Go to the Terminal app (Command Prompt on Windows) and run the "kernel.py" script in whatever location you installed it to.
 
